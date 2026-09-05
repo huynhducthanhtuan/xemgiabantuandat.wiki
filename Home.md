@@ -1,6 +1,10 @@
 # Trích xuất giá sản phẩm - Tạp hóa Tuấn Đạt
 
-Website hỗ trợ **trích xuất và tra cứu giá sản phẩm** cho cửa hàng tạp hóa **Tuấn Đạt**.
+Website **trích xuất giá sản phẩm** tại cửa hàng tạp hóa **Tuấn Đạt**.
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/46e01439-9e83-4ec0-ad00-8e3969d9061d" />
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/1270017a-7c2b-495d-9ea5-13d2e9a39f9e" />
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/9ba01ae4-bd09-4b57-9b15-571d110d9efa" />
 
 ## ✨ Tính năng
 
@@ -20,8 +24,7 @@ Website hỗ trợ **trích xuất và tra cứu giá sản phẩm** cho cửa h
 
 ### Công cụ cần thiết
 
-- Node.js 18+
-- npm
+- [Node.js 18+](https://nodejs.org/en/download)
 
 ### Hướng dẫn cài đặt
 
@@ -55,6 +58,6 @@ npm run dev
 http://localhost:5173
 ```
 
-## 📄 Bản quyền
+## 👥 Nhóm tác giả
 
-[MIT License](LICENSE)
+Huỳnh Đức Thanh Tuấn & Nguyễn Gia Hiền
