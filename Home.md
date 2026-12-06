@@ -31,13 +31,13 @@ Website for **extracting product prices** at **Tuan Dat** grocery store.
 Clone the repository:
 
 ```bash
-git clone https://github.com/huynhducthanhtuan/tuan-dat-grocery-price-tracker.git
+git clone https://github.com/huynhducthanhtuan/xemgiabantuandat.git
 ```
 
 Navigate to the root folder:
 
 ```bash
-cd tuan-dat-grocery-price-tracker
+cd xemgiabantuandat
 ```
 
 Install dependencies:
@@ -58,6 +58,22 @@ The application will run at:
 http://localhost:5173
 ```
 
+## 📚 Documentation publishing
+
+The Markdown documentation can be published to GitHub Pages manually:
+
+1. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**.
+2. Open the **Actions** tab and select **Publish documentation**.
+3. Select **Run workflow**, choose the branch to publish, and confirm.
+
+The workflow builds `README.md` and `.github/CONTRIBUTING.md` with MkDocs, then deploys the site to GitHub Pages.
+
 ## 👥 Authors
 
-[Huynh Duc Thanh Tuan](https://github.com/huynhducthanhtuan) & [Nguyen Gia Hien](https://github.com/hiengianguyen)
+[Huynh Duc Thanh Tuan](https://github.com/huynhducthanhtuan)
+
+## 👥 Contributors
+
+<a href="https://github.com/huynhducthanhtuan/xemgiabantuandat/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=huynhducthanhtuan/xemgiabantuandat" />
+</a>
